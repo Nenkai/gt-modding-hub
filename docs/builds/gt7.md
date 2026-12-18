@@ -134,6 +134,9 @@ The main build of Gran Turismo 7.
         * Volume Date: `09/03/2026 20:03:00` (Serial: `794779380` - PS5)
 
     * 1.70 - 'Quito'
+    * 1.71 - 'Recife'
+    * 1.72 - 'Scotland'
+    * 1.73 - 'Troms'
 
 ---
 
